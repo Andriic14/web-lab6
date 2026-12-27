@@ -585,6 +585,35 @@
         color: var(--color-on-accent);
         cursor: pointer;
     }
+
+    /* Компонування хлібних крихт */
+    .breadcrumbs ol {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-s);
+    }
+
+    .breadcrumbs li {
+        margin: 0;
+    }
+
+    .breadcrumbs li+li::before {
+        content: "/";
+        margin-inline-end: var(--space-s);
+    }
+
+    /* Компонування підвалу */
+    .site-footer {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: var(--space-m);
+    }
+
+    .site-footer p {
+        margin: 0;
+    }
 }
 
 /* 4. Допоміжні класи */
