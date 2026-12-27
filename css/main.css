@@ -720,6 +720,70 @@
         min-inline-size: 0;
         margin: 0;
     }
+
+    /* Сторінка деталей */
+    .details-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: var(--space-l);
+    }
+
+    .details-top__media {
+        flex: 1 1 16rem;
+        max-inline-size: 22rem;
+        min-inline-size: 0;
+        margin: 0;
+    }
+
+    .details-top__media img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .details-top__info {
+        flex: 1 1 20rem;
+        min-inline-size: 0;
+    }
+
+    .specs {
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+    .specs dt {
+        flex: 0 0 8rem;
+        inline-size: auto;
+        border-block-end: 1px solid var(--color-border);
+    }
+
+    .specs dd {
+        flex: 1 1 calc(100% - 8rem);
+        min-inline-size: 0;
+    }
+
+    .page-nav ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-m);
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .page-nav li {
+        margin: 0;
+    }
+
+    .data-table th,
+    .data-table td {
+        overflow-wrap: anywhere;
+    }
+
+    main {
+        padding-inline: var(--space-l);
+    }
 }
 
 /* 4. Допоміжні класи */
