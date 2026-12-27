@@ -54,7 +54,19 @@
 
     <section id="filters">
       <h2>Фільтри</h2>
-      <form class="form" action="#" method="get">
+      <form class="form filters" action="#" method="get">
+        <div class="filters__field">
+          <label for="filter-title">Назва</label>
+          <input type="search" id="filter-title" name="title">
+        </div>
+
+        <div class="filters__field">
+          <label for="filter-sort">Сортування</label>
+          <select id="filter-sort" name="sort">
+            <option value="title">За назвою</option>
+            <option value="date">За датою прем’єри</option>
+          </select>
+        </div>
 
         <fieldset>
           <legend>Тип</legend>
@@ -66,30 +78,20 @@
           <label for="type-series">Серіали</label>
         </fieldset>
 
-        <fieldset>
+        <fieldset class="chips">
           <legend>Жанр</legend>
-          <ul>
-            <li>
-              <input type="checkbox" id="genre-scifi" name="genre" value="scifi">
-              <label for="genre-scifi">Фантастика</label>
-            </li>
-            <li>
-              <input type="checkbox" id="genre-drama" name="genre" value="drama">
-              <label for="genre-drama">Драма</label>
-            </li>
-            <li>
-              <input type="checkbox" id="genre-action" name="genre" value="action">
-              <label for="genre-action">Бойовик</label>
-            </li>
-            <li>
-              <input type="checkbox" id="genre-comedy" name="genre" value="comedy">
-              <label for="genre-comedy">Комедія</label>
-            </li>
-            <li>
-              <input type="checkbox" id="genre-thriller" name="genre" value="thriller">
-              <label for="genre-thriller">Трилер</label>
-            </li>
-          </ul>
+          <input class="chips__input visually-hidden" type="radio" id="genre-all" name="genre" value="all" checked>
+          <label class="chips__label" for="genre-all">Усі жанри</label>
+          <input class="chips__input visually-hidden" type="radio" id="genre-scifi" name="genre" value="scifi">
+          <label class="chips__label" for="genre-scifi">Фантастика</label>
+          <input class="chips__input visually-hidden" type="radio" id="genre-drama" name="genre" value="drama">
+          <label class="chips__label" for="genre-drama">Драма</label>
+          <input class="chips__input visually-hidden" type="radio" id="genre-action" name="genre" value="action">
+          <label class="chips__label" for="genre-action">Бойовик</label>
+          <input class="chips__input visually-hidden" type="radio" id="genre-comedy" name="genre" value="comedy">
+          <label class="chips__label" for="genre-comedy">Комедія</label>
+          <input class="chips__input visually-hidden" type="radio" id="genre-thriller" name="genre" value="thriller">
+          <label class="chips__label" for="genre-thriller">Трилер</label>
         </fieldset>
 
         <button type="submit">Застосувати</button>

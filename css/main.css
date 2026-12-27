@@ -614,6 +614,66 @@
     .site-footer p {
         margin: 0;
     }
+
+    /* Панель фільтрів */
+    .filters {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        gap: var(--space-m);
+        max-inline-size: 48rem;
+    }
+
+    .filters__field {
+        flex: 1 1 14rem;
+        min-inline-size: 0;
+    }
+
+    .filters div {
+        margin: 0;
+    }
+
+    .filters fieldset {
+        flex: 1 1 100%;
+        min-inline-size: 0;
+        margin: 0;
+    }
+
+    .filters button {
+        margin: 0;
+    }
+
+    /* Чипи */
+    .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-s);
+    }
+
+    .chips__label {
+        padding: var(--space-xs) var(--space-m);
+        border: 2px solid var(--color-border);
+        border-radius: var(--radius-pill);
+        background-color: var(--color-card);
+        cursor: pointer;
+    }
+
+    .chips__label:hover {
+        border-color: var(--color-accent);
+        text-decoration: underline;
+    }
+
+    .chips__input:checked+.chips__label {
+        border-color: var(--color-accent);
+        background-color: var(--color-accent);
+        color: var(--color-on-accent);
+        font-weight: bold;
+    }
+
+    .chips__input:focus-visible+.chips__label {
+        outline: 3px solid var(--color-focus);
+        outline-offset: 2px;
+    }
 }
 
 /* 4. Допоміжні класи */
