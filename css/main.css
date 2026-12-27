@@ -301,16 +301,30 @@
         border-radius: var(--radius-s);
     }
 
-    /* Характеристики */
-    .movie-card dl {
-        display: flow-root;
-        margin-block: var(--space-m);
+    /* Характеристики картки */
+    .movie-card__specs {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-s);
+        margin-block: auto var(--space-m);
+    }
+
+    .movie-card__spec {
+        display: flex;
+        flex: 1 1 100%;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-s);
+    }
+
+    .movie-card__spec--genre,
+    .movie-card__spec--watched {
+        flex: 0 1 auto;
+        font-size: 0.875rem;
     }
 
     .movie-card dt {
-        float: inline-start;
-        clear: both;
-        margin-inline-end: var(--space-s);
         color: var(--color-muted);
         font-weight: bold;
     }
@@ -320,22 +334,13 @@
     }
 
     .movie-card dd {
-        margin-inline: 0;
-        margin-block: 0 var(--space-s);
+        margin: 0;
     }
 
-    /* Бейджі: жанр, тривалість, стан */
-    .movie-card dt:nth-of-type(2),
-    .movie-card dt:nth-of-type(4),
-    .movie-card dt:nth-of-type(5) {
-        padding-block: var(--space-xs);
-    }
-
-    .movie-card dt:nth-of-type(2)+dd,
-    .movie-card dt:nth-of-type(4)+dd,
-    .movie-card dt:nth-of-type(5)+dd {
-        display: flow-root;
-        inline-size: fit-content;
+    /* Бейджі */
+    .movie-card__spec--genre dd,
+    .movie-card__spec--duration dd,
+    .movie-card__spec--watched dd {
         padding: var(--space-xs) var(--space-s);
         border: 1px solid var(--color-border);
         border-radius: var(--radius-pill);
@@ -343,18 +348,18 @@
         font-weight: bold;
     }
 
-    .movie-card dt:nth-of-type(2)+dd {
+    .movie-card__spec--genre dd {
         border-color: var(--color-accent);
         color: var(--color-accent);
     }
 
-    .movie-card[data-watched="true"] dt:nth-of-type(5)+dd {
+    .movie-card[data-watched="true"] .movie-card__spec--watched dd {
         border-color: var(--color-success);
         background-color: var(--color-success-bg);
         color: var(--color-success);
     }
 
-    .movie-card[data-watched="false"] dt:nth-of-type(5)+dd {
+    .movie-card[data-watched="false"] .movie-card__spec--watched dd {
         border-color: var(--color-danger);
         background-color: var(--color-danger-bg);
         color: var(--color-danger);
@@ -673,6 +678,25 @@
     .chips__input:focus-visible+.chips__label {
         outline: 3px solid var(--color-focus);
         outline-offset: 2px;
+    }
+
+    /* Компонування картки */
+    .movie-card {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .movie-card h3 {
+        min-inline-size: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .movie-card__more {
+        align-self: flex-start;
+    }
+
+    .movie-card>p {
+        margin-block: var(--space-s) 0;
     }
 }
 
