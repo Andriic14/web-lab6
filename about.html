@@ -1,13 +1,16 @@
 <!DOCTYPE html>
 <html lang="uk">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Про проєкт «Каталог фільмів»: мета каталогу, інструкція користування, плани розвитку та відповіді на часті запитання.">
+  <meta name="description"
+    content="Про проєкт «Каталог фільмів»: мета каталогу, інструкція користування, плани розвитку та відповіді на часті запитання.">
   <title>Про проєкт – Каталог фільмів</title>
   <link rel="icon" href="favicon.ico">
   <link rel="stylesheet" href="css/main.css">
 </head>
+
 <body>
   <header class="site-header">
     <p class="site-header__title">Каталог фільмів</p>
@@ -17,6 +20,11 @@
         <li><a href="about.html" aria-current="page">Про проєкт</a></li>
       </ul>
     </nav>
+    <form class="site-search" role="search" action="index.html" method="get">
+      <label class="visually-hidden" for="site-search">Пошук фільмів і серіалів</label>
+      <input type="search" id="site-search" name="q" placeholder="Пошук…">
+      <button type="submit">Знайти</button>
+    </form>
   </header>
 
   <main class="prose">
@@ -24,16 +32,20 @@
 
     <section id="goal">
       <h2>Мета каталогу</h2>
-      <p>Каталог збирає в одному місці фільми й серіали, які зараз у тренді, і дає змогу швидко побачити головне: жанр, дату прем'єри та тривалість. Проєкт навчальний: я розвиваю його протягом семестру, додаючи нові можливості в кожній лабораторній роботі.</p>
+      <p>Каталог збирає в одному місці фільми й серіали, які зараз у тренді, і дає змогу швидко побачити головне: жанр,
+        дату прем'єри та тривалість. Проєкт навчальний: я розвиваю його протягом семестру, додаючи нові можливості в
+        кожній лабораторній роботі.</p>
     </section>
 
     <section id="how-to">
       <h2>Як користуватися каталогом</h2>
       <ol>
         <li>Відкрийте сторінку «Каталог» через головне меню.</li>
-        <li>Перегляньте картки в розділі «Зараз у тренді»: у кожній є постер, тип, жанр, дата прем'єри та тривалість.</li>
+        <li>Перегляньте картки в розділі «Зараз у тренді»: у кожній є постер, тип, жанр, дата прем'єри та тривалість.
+        </li>
         <li>У блоці «Фільтри» позначте потрібні тип і жанр (сама фільтрація з'явиться після вивчення JavaScript).</li>
-        <li>Натисніть назву фільму в картці, щоб відкрити сторінку з повним описом, характеристиками та таблицею порівняння.</li>
+        <li>Натисніть назву фільму в картці, щоб відкрити сторінку з повним описом, характеристиками та таблицею
+          порівняння.</li>
         <li>Поверніться до переліку через хлібні крихти або посилання «Повернутися до каталогу».</li>
       </ol>
     </section>
@@ -49,31 +61,34 @@
     </section>
 
     <section id="overview">
-        <h2>Відеоогляд каталогу</h2>
-        <figure>
-            <video controls width="640" height="360" preload="metadata" poster="media/overview-poster.jpg">
-                <source src="media/overview.webm" type="video/webm">
-                <source src="media/overview.mp4" type="video/mp4">
-                <track kind="captions" src="media/overview.uk.vtt" srclang="uk" label="Українська" default>
-                <p>Ваш браузер не відтворює відео. <a href="media/overview.mp4">Завантажте відеофайл</a>.</p>
-            </video>
-            <figcaption>Короткий огляд каталогу з голосовим коментарем і субтитрами</figcaption>
-        </figure>
+      <h2>Відеоогляд каталогу</h2>
+      <figure>
+        <video controls width="640" height="360" preload="metadata" poster="media/overview-poster.jpg">
+          <source src="media/overview.webm" type="video/webm">
+          <source src="media/overview.mp4" type="video/mp4">
+          <track kind="captions" src="media/overview.uk.vtt" srclang="uk" label="Українська" default>
+          <p>Ваш браузер не відтворює відео. <a href="media/overview.mp4">Завантажте відеофайл</a>.</p>
+        </video>
+        <figcaption>Короткий огляд каталогу з голосовим коментарем і субтитрами</figcaption>
+      </figure>
     </section>
 
     <section id="faq" class="faq">
       <h2>Часті запитання</h2>
       <details name="faq" class="faq__item">
         <summary>Чому фільтри в каталозі поки нічого не фільтрують?</summary>
-        <p>Форму фільтрів створено в попередній роботі, але логіки в ній немає. Фільтрація стане можливою після вивчення JavaScript.</p>
+        <p>Форму фільтрів створено в попередній роботі, але логіки в ній немає. Фільтрація стане можливою після вивчення
+          JavaScript.</p>
       </details>
       <details name="faq" class="faq__item">
         <summary>Чому всі картки ведуть на одну сторінку деталей?</summary>
-        <p>Зараз деталі підготовлено для одного фільму – Spider-Man: Brand New Day. Коли сторінка отримає динамічне наповнення, вона показуватиме той фільм, який обрано в каталозі.</p>
+        <p>Зараз деталі підготовлено для одного фільму – Spider-Man: Brand New Day. Коли сторінка отримає динамічне
+          наповнення, вона показуватиме той фільм, який обрано в каталозі.</p>
       </details>
       <details name="faq" class="faq__item">
         <summary>Звідки взято постери та дані про фільми?</summary>
-        <p>Постери є промоматеріалами фільмів і належать правовласникам, а дані про фільми я зібрав із відкритих джерел. Перелік джерел наведено у звіті до лабораторної роботи.</p>
+        <p>Постери є промоматеріалами фільмів і належать правовласникам, а дані про фільми я зібрав із відкритих джерел.
+          Перелік джерел наведено у звіті до лабораторної роботи.</p>
       </details>
     </section>
 
@@ -93,4 +108,5 @@
     <p>Постери належать їхнім правовласникам.</p>
   </footer>
 </body>
+
 </html>
