@@ -159,18 +159,28 @@
           <fieldset>
             <legend>Ваш відгук</legend>
 
-            <fieldset>
+            <fieldset class="form__options">
               <legend>Оцінка від 1 до 5 (обов'язкове)</legend>
-              <input id="review-rating-1" name="rating" type="radio" value="1" required>
-              <label for="review-rating-1">1</label>
-              <input id="review-rating-2" name="rating" type="radio" value="2">
-              <label for="review-rating-2">2</label>
-              <input id="review-rating-3" name="rating" type="radio" value="3">
-              <label for="review-rating-3">3</label>
-              <input id="review-rating-4" name="rating" type="radio" value="4">
-              <label for="review-rating-4">4</label>
-              <input id="review-rating-5" name="rating" type="radio" value="5">
-              <label for="review-rating-5">5</label>
+              <span class="form__option">
+                <input id="review-rating-1" name="rating" type="radio" value="1" required>
+                <label for="review-rating-1">1</label>
+              </span>
+              <span class="form__option">
+                <input id="review-rating-2" name="rating" type="radio" value="2">
+                <label for="review-rating-2">2</label>
+              </span>
+              <span class="form__option">
+                <input id="review-rating-3" name="rating" type="radio" value="3">
+                <label for="review-rating-3">3</label>
+              </span>
+              <span class="form__option">
+                <input id="review-rating-4" name="rating" type="radio" value="4">
+                <label for="review-rating-4">4</label>
+              </span>
+              <span class="form__option">
+                <input id="review-rating-5" name="rating" type="radio" value="5">
+                <label for="review-rating-5">5</label>
+              </span>
             </fieldset>
 
             <div>
@@ -194,13 +204,15 @@
               <p id="review-comment-hint">Необов'язково. Якщо пишете, то від 10 до 1000 символів.</p>
             </div>
 
-            <div>
+            <div class="form__check">
               <input id="review-agreement" name="agreement" type="checkbox" value="true" required>
               <label for="review-agreement">Погоджуюсь з правилами публікації відгуків (обов'язкове)</label>
             </div>
           </fieldset>
 
-          <button type="submit">Надіслати відгук</button>
+          <div class="form__actions">
+            <button type="submit">Надіслати відгук</button>
+          </div>
         </form>
       </section>
     </div>

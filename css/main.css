@@ -784,6 +784,37 @@
     main {
         padding-inline: var(--space-l);
     }
+
+    /* Компонування форм */
+    .form__options {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-m);
+    }
+
+    .form__option,
+    .form__check {
+        display: flex;
+        align-items: center;
+        gap: var(--space-xs);
+    }
+
+    .form__option input,
+    .form__check input {
+        flex-shrink: 0;
+        margin: 0;
+    }
+
+    .form__actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-s);
+    }
+
+    .form__actions button {
+        margin: 0;
+    }
 }
 
 /* 4. Допоміжні класи */
